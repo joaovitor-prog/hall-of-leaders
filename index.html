@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hall of Leaders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Text&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <img loading="lazy" …>
+    <div class="custom-cursor" id="cursor"></div>
+
+    <button id="sound-toggle" aria-label="Ativar som">
+      SOM: DESLIGADO
+    </button>
+
+    <audio id="ambient-sound" loop>
+      <source
+        src="https://upload.wikimedia.org/wikipedia/commons/1/13/Het_afdraaien_en_terugspoelen_van_een_band_in_een_tape-unit_-_SoundCloud_-_Beeld_en_Geluid.ogg"
+        type="audio/ogg">
+    </audio>
+
+
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <h1>HALL OF LEADERS</h1>
+      <p>Séculos de poder • Séculos de crimes</p>
+    </header>
+
+    <main class="gallery" id="gallery"></main>
+
+    <section class="death-section">
+      <h2>Quanto vale sua vida? Para eles, nada.</h2>
+      <p class="death-subtitle">
+        Estimativas históricas aproximadas. Cada caveira simboliza 1 milhão de
+        vidas retiradas pelas mãos do líder.
+      </p>
+
+      <div id="deathChart" class="death-chart"></div>
+    </section>
+
+    <section class="death-scale">
+      <h2>Escala de violência</h2>
+      <p class="scale-subtitle">
+        Representação visual aproximada do impacto humano causado por líderes de Estado.
+      </p>
+
+      <div id="deathScaleContainer"></div>
+    </section>
+
+
+    <section class="friction-section" id="friction">
+      <div class="friction-track">
+
+        <div class="friction-step">
+          <p class="friction-text">Não começa com campos.</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Bundesarchiv_Bild_102-04062A%2C_N%C3%BCrnberg%2C_Reichsparteitag%2C_SA-_und_SS-Appell.jpg"
+            alt="Manifestação a favor do regime nazista.">
+        </div>
+
+        <div class="friction-step">
+          <p class="friction-text">Começa com discurso.</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Bundesarchiv_Bild_119-11-19-12%2C_Adolf_Hitler_bei_Ortsgruppenfeier_der_NSDAP_Rosenheim.jpg"
+            alt="Discurso político em regime totalitário">
+        </div>
+
+        <div class="friction-step">
+          <p class="friction-text">Não começa com censura.</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/1/12/Nazi_Germany_1933-05_Aktion_wider_den_undeutschen_Geist_Public_burning_of_unwanted_books_and_publications_SA_Sturmabteilung_Marching_people_Propaganda_action_Narodowe_Archiwum_Cyfrowe_3_1_0_17_12431_34432_Public_domain.jpg"
+            alt="Queima de livros em Berlim, 1933">
+        </div>
+
+        <div class="friction-step">
+          <p class="friction-text">Começa com aplauso.</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/05/Mussolini_neemt_parade_af%2C_RP-F-F01590.jpg"
+            alt="Multidão apoiando Mussolini">
+        </div>
+
+        <div class="friction-step">
+          <p class="friction-text final">
+            Quando a violência vira norma,<br>
+            a história já falhou antes.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="language-section" id="language">
+      <h2 class="language-title">A linguagem em comum</h2>
+
+      <div class="language-list">
+
+        <div class="language-item" data-leaders="Adolf Hitler e Benito Mussolini">
+          <p class="phrase">“É pelo bem da nação.”</p>
+          <span class="echo">usado antes por</span>
+        </div>
+
+        <div class="language-item" data-leaders="Joseph Stalin e Mao Tse Tung">
+          <p class="phrase">“Medidas excepcionais.”</p>
+          <span class="echo">usado antes por</span>
+        </div>
+
+        <div class="language-item" data-leaders="Francisco Franco e Augusto Pinochet">
+          <p class="phrase">“Inimigos internos.”</p>
+          <span class="echo">usado antes por</span>
+        </div>
+
+        <div class="language-item" data-leaders="Richard Nixon e Vladimir Lenin">
+          <p class="phrase">“A imprensa mente.”</p>
+          <span class="echo">usado antes por</span>
+        </div>
+
+        <div class="language-item" data-leaders="Napoleão Bonaparte e Pol Pot">
+          <p class="phrase">“Não há alternativa.”</p>
+          <span class="echo">usado antes por</span>
+        </div>
+
+      </div>
+
+      <p class="language-final">
+        As palavras mudam de boca.<br>
+        O efeito permanece.
+      </p>
+    </section>
+
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+
+        <div class="footer-section">
+          <h4>Sobre o projeto:</h4>
+          <p>
+            Este site é uma experiência visual e documental que reúne líderes          históricos associados a crimes de Estado, genocídios, repressões             políticas e violações sistemáticas de direitos humanos.
+          </p>
+          <p>
+            O objetivo não é espetacularizar a violência, mas evidenciar seus        padrões, permanências e consequências históricas.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Fontes e referências</h4>
+        <ul>
+          <li>Wikipédia (dados biográficos e históricos)</li>
+          <li>Wikimedia Commons (imagens em domínio público)</li>
+          <li>Relatórios da ONU e tribunais internacionais</li>
+          <li>Obras historiográficas e registros acadêmicos</li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Nota metodológica</h4>
+        <p>
+           As estimativas de vítimas variam conforme a fonte histórica. 
+           Os números apresentados são aproximações amplamente aceitas na literatura acadêmica e não pretendem exatidão estatística.
+        </p>
+        <p>
+          Censuras visuais e glitches representam a fragmentação, ocultação e disputa da memória histórica.
+        </p>
+      </div>
+
+      </div>
+    
+
+      <div class="footer-bottom">
+        <span>Arquivo encerrado.</span>
+        <span>© Experiência histórica — uso educacional e crítico.</span>
+      </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
